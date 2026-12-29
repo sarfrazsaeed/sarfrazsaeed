@@ -1,4 +1,4 @@
-[![Sarfraz Saeed — Full-stack developer in Islamabad, Pakistan. MERN, TypeScript and interactive 3D.](./assets/profile.webp)](https://portfolio-v2-sarfrazdev.vercel.app/)
+<a href="https://portfolio-v2-sarfrazdev.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/sarfrazsaeed/sarfrazsaeed/main/assets/hero.svg" alt="Sarfraz Saeed — Full-Stack MERN Developer" /></a>
 
 <p align="center">
   <a href="https://portfolio-v2-sarfrazdev.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
@@ -8,39 +8,45 @@
   <a href="https://www.fiverr.com/s/o8RPzzG">Fiverr</a>
 </p>
 
-I build full-stack web apps with a focus on frontend engineering. My favorite problems are the ones you can see on screen, like helping a recruiter understand a candidate match or showing a shopper whether a sofa will fit.
+## Full-Stack MERN Developer
 
-## Selected work
+I build SaaS products and interactive storefronts with **MongoDB, Express, React and Node.js**. I work across the stack, from database design and authenticated APIs to TypeScript interfaces and real-time 3D product previews.
 
-### [SmartHire](https://smart-hr-job-matching.vercel.app/) · Recruitment platform
+### Tech stack
 
-Recruiters can parse résumés, see why a candidate matches a role and track applicants through six hiring stages. I built the React and TypeScript dashboard, the Express API and MongoDB storage, including email verification and account recovery.
+<p align="center">
+  <strong>Core stack</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,ts,nextjs" alt="MongoDB, Express, React, Node.js, TypeScript, Next.js" /><br><br>
+  <strong>Frontend &amp; interactive 3D</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=js,html,css,tailwind,threejs,vite" alt="JavaScript, HTML, CSS, Tailwind CSS, Three.js, Vite" /><br>
+  <sub>React Three Fiber · GSAP · Framer Motion · Lenis · Zustand</sub><br><br>
+  <strong>Development &amp; delivery</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=git,githubactions,postman,vitest,vercel,vscode" alt="Git, GitHub Actions, Postman, Vitest, Vercel, VS Code" /><br>
+  <sub>MongoDB Atlas · Mongoose · REST APIs · JWT · Playwright</sub>
+</p>
 
-[Try the demo →](https://smart-hr-job-matching.vercel.app/)
+## Selected projects
 
-### [FORMAÉ](https://formae-3d-studio.vercel.app/) · Interactive furniture studio
+**[SmartHire](https://smart-hr-job-matching.vercel.app/) · Recruitment SaaS**  
+I built a six-stage hiring pipeline with résumé parsing, explainable candidate matching and shared recruiter workspaces. The Express API handles email verification and account recovery.
 
-Shoppers can rotate a modular sofa, compare fabrics under different lighting and check the fit against their room width. I used Next.js and React Three Fiber to keep the 3D preview, price and shareable configuration in sync.
+`React` `TypeScript` `Node.js` `Express` `MongoDB`  [Live demo ↗](https://smart-hr-job-matching.vercel.app/)
 
-[Open the studio →](https://formae-3d-studio.vercel.app/) &nbsp; · &nbsp; [Source](https://github.com/sarfrazsaeed/formae-3d-studio) &nbsp; · &nbsp; [Design case study](https://www.behance.net/gallery/260631389/FORMAE-Interactive-3D-Furniture-Store-Web-Design)
+**[FORMAÉ](https://formae-3d-studio.vercel.app/) · 3D furniture configurator**  
+Shoppers can switch fabrics, adjust lighting and check room fit. The 3D preview and price update together, and a shareable link preserves the configuration.
 
-### More projects
+`Next.js` `React Three Fiber` `Zustand`  [Live studio ↗](https://formae-3d-studio.vercel.app/) · [Code](https://github.com/sarfrazsaeed/formae-3d-studio) · [Case study](https://www.behance.net/gallery/260631389/FORMAE-Interactive-3D-Furniture-Store-Web-Design)
 
 - **[PulseCRM](https://pulsecrm-kappa.vercel.app/)** — A Next.js workspace for agencies to track deals, retainers and upcoming renewals. [Source](https://github.com/sarfrazsaeed/pulsecrm)
 - **[Veltrix AI](https://veltrix-ai-five.vercel.app/)** — An interactive concept that uses Three.js and GSAP to explain how AI agents and human reviewers process an invoice. [Source](https://github.com/sarfrazsaeed/veltrix-ai)
 - **[NovaSaaS](https://novasaas-landing-page-hazel.vercel.app/)** — A responsive SaaS landing page built with React, Vite and Framer Motion. [Source](https://github.com/sarfrazsaeed/novasaas-landing-page)
 
-## Tools I use
+## Experience
 
-| Area | Technologies |
-| --- | --- |
-| Interfaces | TypeScript, JavaScript, React, Next.js, Tailwind CSS, Zustand |
-| APIs and data | Node.js, Express, REST, MongoDB Atlas, Mongoose, JWT |
-| 3D and motion | Three.js, React Three Fiber, GSAP, Framer Motion, Lenis |
-| Testing and delivery | Vitest, Playwright, Vite, GitHub Actions, Vercel |
+**FlyRank · Front-end AI Engineering Intern**  ·  Jul–Aug 2026
 
-## Background
+I built SmartHire’s candidate qualification chat, connecting the React interface to a language model through a serverless API.
 
-I study Computer Science at **Air University, Islamabad**. During my **Front-end AI Engineering internship at FlyRank** (July–August 2026), I built SmartHire’s candidate qualification chat as my capstone, connecting a React interface to a language model through a serverless API.
+---
 
-**Open to remote freelance projects, internships and junior developer roles.** [Get in touch on LinkedIn →](https://www.linkedin.com/in/sarfraz-saeed-b05297418)
+**Available for freelance projects and remote full-stack roles.**  [Contact me on LinkedIn ↗](https://www.linkedin.com/in/sarfraz-saeed-b05297418)
