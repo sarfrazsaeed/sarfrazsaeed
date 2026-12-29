@@ -1,183 +1,46 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:C6FF3D&height=180&section=header&text=Sarfraz%20Saeed&fontSize=52&fontColor=F2EEE3&fontAlignY=36&desc=MERN%20Stack%20Developer%20%C2%B7%20Frontend%20Specialist%20%C2%B7%20AI-curious&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
-
-<a href="https://portfolio-v2-sarfrazdev.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=C6FF3D&center=true&vCenter=true&width=620&lines=MongoDB+%C2%B7+Express+%C2%B7+React+%C2%B7+Node.js;Next.js+%2B+TypeScript+in+production;GSAP+%26+Framer+Motion+interfaces;Shipping+AI-powered+features+with+LLM+APIs" alt="Typing SVG" />
-</a>
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Live-C6FF3D?style=for-the-badge&logo=vercel&logoColor=0A0A0A&labelColor=0A0A0A)](https://portfolio-v2-sarfrazdev.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A)](https://www.linkedin.com/in/sarfraz-saeed-b05297418)
-[![Fiverr](https://img.shields.io/badge/Fiverr-Hire_Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white&labelColor=0A0A0A)](https://www.fiverr.com/s/o8RPzzG)
-
-</div>
-
----
-
-### `> whoami`
-
-I'm a **MERN stack developer** from Islamabad, Pakistan 🇵🇰, studying Computer Science at **Air University**. I started as a frontend specialist and now ship **full-stack products**: polished, animated React/Next.js interfaces backed by Node.js, Express and MongoDB APIs.
-
-```ts
-const sarfraz = {
-  role: "MERN Stack Developer",
-  focus: ["Full-stack web apps", "Motion-rich UI", "AI-powered features"],
-  stack: {
-    frontend: ["React 18", "Next.js", "TypeScript", "Tailwind CSS", "GSAP", "Framer Motion"],
-    backend: ["Node.js", "Express", "MongoDB", "Mongoose", "REST APIs"],
-    tooling: ["Vite", "Vitest", "GitHub Actions", "Vercel", "Render"],
-  },
-  experience: "Front-end AI Engineering Intern @ FlyRank (Jul–Aug 2026)",
-  nextUp: "AI engineering: building with LLMs end to end",
-  openTo: ["Internships", "Junior roles", "Freelance", "Remote"],
-};
-```
-
----
-
-### 🧰 Tech Stack
+[![Sarfraz Saeed — Full-stack developer in Islamabad, Pakistan. MERN, TypeScript and interactive 3D.](./assets/profile.webp)](https://portfolio-v2-sarfrazdev.vercel.app/)
 
 <p align="center">
-  <b>Frontend</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&theme=dark" />
-</p>
-<p align="center">
-  <b>Backend & Database</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postman&theme=dark" />
-</p>
-<p align="center">
-  <b>Tooling & Deploy</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=vite,git,github,githubactions,vercel,vscode&theme=dark" />
+  <a href="https://portfolio-v2-sarfrazdev.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/sarfraz-saeed-b05297418">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://www.behance.net/sarfrazsaeed">Behance</a> &nbsp; · &nbsp;
+  <a href="https://dribbble.com/sarfraz-saeed">Dribbble</a> &nbsp; · &nbsp;
+  <a href="https://www.fiverr.com/s/o8RPzzG">Fiverr</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/GSAP-0A0A0A?style=flat-square&logo=greensock&logoColor=C6FF3D" />
-  <img src="https://img.shields.io/badge/Framer_Motion-0A0A0A?style=flat-square&logo=framer&logoColor=C6FF3D" />
-  <img src="https://img.shields.io/badge/Zustand-0A0A0A?style=flat-square&logoColor=C6FF3D" />
-  <img src="https://img.shields.io/badge/React_Router-0A0A0A?style=flat-square&logo=reactrouter&logoColor=C6FF3D" />
-  <img src="https://img.shields.io/badge/Vitest-0A0A0A?style=flat-square&logo=vitest&logoColor=C6FF3D" />
-  <img src="https://img.shields.io/badge/Claude_API-0A0A0A?style=flat-square&logo=anthropic&logoColor=C6FF3D" />
-</p>
+I build full-stack web apps with a focus on frontend engineering. My favorite problems are the ones you can see on screen, like helping a recruiter understand a candidate match or showing a shopper whether a sofa will fit.
 
----
+## Selected work
 
-### 🚀 Featured Work
+### [SmartHire](https://smart-hr-job-matching.vercel.app/) · Recruitment platform
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Recruiters can parse résumés, see why a candidate matches a role and track applicants through six hiring stages. I built the React and TypeScript dashboard, the Express API and MongoDB storage, including email verification and account recovery.
 
-#### 🌐 Portfolio v2 · *Full-stack*
-Personal site with a 3D hero, scroll-driven colour shifts and a **working contact backend**.
+[Try the demo →](https://smart-hr-job-matching.vercel.app/)
 
-`Next.js` `TypeScript` `GSAP` `Framer Motion` `Express` `MongoDB` `Resend`
+### [FORMAÉ](https://formae-3d-studio.vercel.app/) · Interactive furniture studio
 
-Messages are stored in MongoDB and delivered by email through an Express API on Render.
+Shoppers can rotate a modular sofa, compare fabrics under different lighting and check the fit against their room width. I used Next.js and React Three Fiber to keep the 3D preview, price and shareable configuration in sync.
 
-[**Live →**](https://portfolio-v2-sarfrazdev.vercel.app/)
+[Open the studio →](https://formae-3d-studio.vercel.app/) &nbsp; · &nbsp; [Source](https://github.com/sarfrazsaeed/formae-3d-studio) &nbsp; · &nbsp; [Design case study](https://www.behance.net/gallery/260631389/FORMAE-Interactive-3D-Furniture-Store-Web-Design)
 
-</td>
-<td width="50%" valign="top">
+### More projects
 
-#### ⚡ SmartHire · *AI-powered HR matching*
-Candidate-to-job matching engine with an **AI qualification chat** that calls Claude through a server-side API route.
+- **[PulseCRM](https://pulsecrm-kappa.vercel.app/)** — A Next.js workspace for agencies to track deals, retainers and upcoming renewals. [Source](https://github.com/sarfrazsaeed/pulsecrm)
+- **[Veltrix AI](https://veltrix-ai-five.vercel.app/)** — An interactive concept that uses Three.js and GSAP to explain how AI agents and human reviewers process an invoice. [Source](https://github.com/sarfrazsaeed/veltrix-ai)
+- **[NovaSaaS](https://novasaas-landing-page-hazel.vercel.app/)** — A responsive SaaS landing page built with React, Vite and Framer Motion. [Source](https://github.com/sarfrazsaeed/novasaas-landing-page)
 
-`React 18` `TypeScript` `Claude API` `Chart.js` `Vitest` `GitHub Actions`
+## Tools I use
 
-Weighted scoring · PDF resume parsing · analytics dashboard · 36 unit tests in CI
+| Area | Technologies |
+| --- | --- |
+| Interfaces | TypeScript, JavaScript, React, Next.js, Tailwind CSS, Zustand |
+| APIs and data | Node.js, Express, REST, MongoDB Atlas, Mongoose, JWT |
+| 3D and motion | Three.js, React Three Fiber, GSAP, Framer Motion, Lenis |
+| Testing and delivery | Vitest, Playwright, Vite, GitHub Actions, Vercel |
 
-[**Live →**](https://sarfrazsaeed.github.io/smart-hr-job-matching/) · [**Code →**](https://github.com/sarfrazsaeed/smart-hr-job-matching)
+## Background
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+I study Computer Science at **Air University, Islamabad**. During my **Front-end AI Engineering internship at FlyRank** (July–August 2026), I built SmartHire’s candidate qualification chat as my capstone, connecting a React interface to a language model through a serverless API.
 
-#### 📇 PulseCRM · *CRM with AI assistant*
-CRM dashboard built with Next.js, with a built-in AI assistant interface.
-
-`Next.js` `TypeScript` `Tailwind CSS`
-
-[**Code →**](https://github.com/sarfrazsaeed/pulsecrm)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🍕 FoodieX · *Food delivery app*
-12 Pakistani restaurants with full menus, cart, 3-step checkout and animated order tracking.
-
-`React 18` `TypeScript` `GSAP` `Framer Motion` `Zustand`
-
-[**Live →**](https://sarfrazsaeed.github.io/foodiex/) · [**Code →**](https://github.com/sarfrazsaeed/foodiex)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 👟 ShopNest · *Premium sneaker store*
-Dark luxury e-commerce: 16 products, filters and search, cart drawer, wishlist and checkout.
-
-`React 18` `TypeScript` `Tailwind CSS` `GSAP` `Zustand`
-
-[**Live →**](https://sarfrazsaeed.github.io/shopnest/) · [**Code →**](https://github.com/sarfrazsaeed/shopnest)
-
-</td>
-<td width="50%" valign="top">
-
-#### ✨ NovaSaaS · *SaaS landing page*
-Animated landing page with scroll reveals and a monthly/yearly pricing toggle.
-
-`React 18` `TypeScript` `Tailwind CSS` `Framer Motion`
-
-[**Code →**](https://github.com/sarfrazsaeed/novasaas-landing-page)
-
-</td>
-</tr>
-</table>
-
----
-
-### 🏆 Experience & Certification
-
-- **Front-end AI Engineering Intern, FlyRank** · Jul–Aug 2026  
-  Final capstone *"Ship It: Your First Production AI Product"* was **approved**. I shipped SmartHire's AI qualification chat (Vite + React + TypeScript, Vercel serverless route calling Claude).  
-  🎓 FlyRank Certificate · ID `FR-D11-4351D-BFA04`
-
----
-
-### 🛣️ Roadmap
-
-```diff
-+ Frontend mastery       React · TypeScript · Next.js · GSAP · Framer Motion      ✔ shipped
-+ MERN full-stack        Node.js · Express · MongoDB · auth · REST APIs           ▶ now
-! Production depth       Testing · CI/CD · Docker · performance                   ◷ next
-! AI engineering         LLM apps · RAG · agents · evals                          ◷ next
-```
-
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sarfrazsaeed&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=C6FF3D&icon_color=C6FF3D&text_color=F2EEE3&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarfrazsaeed&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=C6FF3D&text_color=F2EEE3" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sarfrazsaeed&bg_color=0A0A0A&color=F2EEE3&line=C6FF3D&point=F2EEE3&area=true&area_color=C6FF3D&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
-
-**Open to internships, junior MERN roles and freelance work · Islamabad · Remote-friendly**
-
-[![Portfolio](https://img.shields.io/badge/See_my_portfolio-C6FF3D?style=for-the-badge&logoColor=0A0A0A)](https://portfolio-v2-sarfrazdev.vercel.app/)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C6FF3D,100:0A0A0A&height=100&section=footer" width="100%" />
-
-</div>
+**Open to remote freelance projects, internships and junior developer roles.** [Get in touch on LinkedIn →](https://www.linkedin.com/in/sarfraz-saeed-b05297418)
